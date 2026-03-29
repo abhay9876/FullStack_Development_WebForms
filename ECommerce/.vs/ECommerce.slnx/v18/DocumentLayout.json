@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|c:\\users\\vikra\\onedrive\\desktop\\c#_training\\full stack\\ecommerce\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Order.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\SignUp.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:SignUp.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:History.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:History.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Site1.Master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Site1.Master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminSignup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminSignup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminDashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A78859-A781-4DE7-91A1-9C0C701AA310}|ECommerce.csproj|solutionrelative:AdminLogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1300,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 158,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "Cart.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Cart.aspx.cs",
+              "RelativeToolTip": "Cart.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T06:42:16.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Order.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.designer.cs",
+              "RelativeToolTip": "Order.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:11:55.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx.cs",
+              "RelativeToolTip": "Dashboard.aspx.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAowIQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:16:21.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SignUp.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\SignUp.aspx.cs",
+              "RelativeDocumentMoniker": "SignUp.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\SignUp.aspx.cs",
+              "RelativeToolTip": "SignUp.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:26:47.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx",
+              "RelativeDocumentMoniker": "Order.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx",
+              "RelativeToolTip": "Order.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T03:01:34.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "History.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx",
+              "RelativeDocumentMoniker": "History.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx",
+              "RelativeToolTip": "History.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T10:59:48.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Cart.aspx",
+              "RelativeDocumentMoniker": "Cart.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Cart.aspx",
+              "RelativeToolTip": "Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T06:21:48.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.cs",
+              "RelativeDocumentMoniker": "Order.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Order.aspx.cs",
+              "RelativeToolTip": "Order.aspx.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA3wDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T03:04:18.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "History.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx.cs",
+              "RelativeDocumentMoniker": "History.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\History.aspx.cs",
+              "RelativeToolTip": "History.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T03:19:43.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master",
+              "RelativeDocumentMoniker": "Site1.Master",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master",
+              "RelativeToolTip": "Site1.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T06:29:34.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "Dashboard.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Dashboard.aspx",
+              "RelativeToolTip": "Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T10:28:04.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site1.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master.designer.cs",
+              "RelativeDocumentMoniker": "Site1.Master.designer.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Site1.Master.designer.cs",
+              "RelativeToolTip": "Site1.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T06:57:59.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminSignup.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx",
+              "RelativeDocumentMoniker": "AdminSignup.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx",
+              "RelativeToolTip": "AdminSignup.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T07:22:22.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminSignup.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx.cs",
+              "RelativeDocumentMoniker": "AdminSignup.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminSignup.aspx.cs",
+              "RelativeToolTip": "AdminSignup.aspx.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:27:00.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx",
+              "RelativeDocumentMoniker": "AdminLogin.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx",
+              "RelativeToolTip": "AdminLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T07:34:35.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:06:01.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-10T09:10:07.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminDashboard.aspx",
+              "RelativeToolTip": "AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T07:34:15.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminLogin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx.cs",
+              "RelativeDocumentMoniker": "AdminLogin.aspx.cs",
+              "ToolTip": "C:\\Users\\vikra\\OneDrive\\Desktop\\C#_Training\\Full Stack\\ECommerce\\AdminLogin.aspx.cs",
+              "RelativeToolTip": "AdminLogin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:44:49.847Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
